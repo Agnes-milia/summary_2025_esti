@@ -23,6 +23,11 @@ return new class extends Migration
             'name' => 'Ryanair',
             'country' => 'Spain'
         ]);
+
+        Airline::create([
+            'name' => 'Wizzair',
+            'country' => 'Hungary'
+        ]);
     }
 
     /**
